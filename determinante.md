@@ -1,3 +1,5 @@
+[← Zurück zur Startseite](index.md)
+
 \begin{tcolorbox}[
 	colback=gray!10,      % Hintergrundfarbe (optional)
 	colframe=black,       % Rahmenfarbe
