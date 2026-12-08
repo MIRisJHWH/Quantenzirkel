@@ -1,10 +1,6 @@
----
-layout: default
----
-
 [← Zurück zur Startseite](index.md)
 
-\begin{tcolorbox}[
+{{\begin{tcolorbox}[
 	colback=gray!10,      % Hintergrundfarbe (optional)
 	colframe=black,       % Rahmenfarbe
 	boxrule=0.8pt,        % Rahmendicke
@@ -22,3 +18,4 @@ Die Matrizen P bzw. Q sind die Lieder, die durch folgende Darstellung defniniert
 \begin{equation}
 	P= \frac{1}{N}\sum_{i=0}^{N-1} \ket{x_n} \bra{x_{n+1}} \text{.}
 \end{equation}
+}}
