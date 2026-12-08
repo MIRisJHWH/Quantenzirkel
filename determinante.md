@@ -24,3 +24,4 @@ Die Matrizen P bzw. Q sind die Lieder, die durch folgende Darstellung defniniert
 	P= \frac{1}{N}\sum_{i=0}^{N-1} \ket{x_n} \bra{x_{n+1}} \text{.}
 \end{equation}
 }}
+{{ content }}
