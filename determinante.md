@@ -6,5 +6,5 @@ title: Deteminant-Quotientensatz
 
 # Determinant
 
-	maximize $ \det (P-Q) \rightarrow $ verschiedenartig \\
-	minimize $ \det (P-Q) \rightarrow $ ähnlich
+maximize $ \det (P-Q) \rightarrow $ verschiedenartig \\
+minimize $ \det (P-Q) \rightarrow $ ähnlich
