@@ -1,3 +1,11 @@
+---
+title: Herleitung-Quatenmechanik
+---
+
+[← Zurück zur Startseite](index.md)
+
+# Quantenmechanik
+
 Als erstes möchte ich den Energie- bzw. den Impulsoperator aus der Kinematik herleiten.
 
 Es gelte:
