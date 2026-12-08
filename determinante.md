@@ -1,9 +1,4 @@
----
-title: Deteminant-Quotientensatz
----
-
 [← Zurück zur Startseite](index.md)
-
 # Determinant
 \begin{tcolorbox}[
 	colback=gray!10,      % Hintergrundfarbe (optional)
