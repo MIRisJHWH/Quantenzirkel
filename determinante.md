@@ -1,4 +1,5 @@
----
+layout: default
+
 [← Zurück zur Startseite](index.md)
 
 \begin{tcolorbox}[
