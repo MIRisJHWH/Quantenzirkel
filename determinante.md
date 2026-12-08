@@ -8,7 +8,7 @@
 	]
 	maximize $ \det (P-Q) \rightarrow $ verschiedenartig \\
 	minimize $ \det (P-Q) \rightarrow $ ähnlich
-	\end{tcolorbox}
+\end{tcolorbox}
 	
 			
 Die Matrizen P bzw. Q sind die Lieder, die durch folgende Darstellung defniniert bzw. beschrieben werden:
