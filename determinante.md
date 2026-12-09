@@ -1,8 +1,3 @@
----
-layout: default
-title: Meine Unterseite
----
-
 [← Zurück zur Startseite](index.md)
 
 \begin{tcolorbox}[
