@@ -1,7 +1,7 @@
 [← Zurück zur Startseite](index.md)
 
-maximize $$ \det (P-Q) \rightarrow $$ verschiedenartig
-minimize $$ \det (P-Q) \rightarrow $$ ähnlich
+maximize $$ \\det (P-Q) \\rightarrow $$ verschiedenartig
+minimize $$ \\det (P-Q) \\rightarrow $$ ähnlich
 	
 			
 Die Matrizen P bzw. Q sind die Lieder, die durch folgende Darstellung defniniert bzw. beschrieben werden:
