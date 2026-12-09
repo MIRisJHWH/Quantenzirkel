@@ -1,7 +1,3 @@
----
-title: Herleitung-Quatenmechanik
----
-
 [← Zurück zur Startseite](index.md)
 
 # Quantenmechanik
