@@ -1,3 +1,8 @@
+---
+layout: default
+title: Startseite
+---
+
 [← Zurück zur Startseite](index.md)
 
 # Quantenmechanik
