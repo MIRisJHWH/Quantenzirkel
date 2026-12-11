@@ -52,7 +52,7 @@ $$\ket{a^{(i)}}= \begin{pmatrix} \Theta_1(t) \\ \Theta_2(t) \\ . \\ . \\ . \\ \T
 
 Das sind Theta-Stufenfunktionen. Sie charakterisieren den Notenlauf. Es ist dann aber so, dass  sie falls der Index $n$ wieder in Erscheinung tritt, 'geslict' werden müssten. Denn der Notenlaufvektor $\ket{a^{(i)}}$ kann seinerseits geslict werden. Das sieht dann in der Praxis so aus, dass man einfach die Zeitschritte mit den slices $n$ von oben identifiziert und dann sollte es auch nur Identitäten 1 und 0 geben:
 
-$$ \text{z.B. }\ket{a^{(\text{Geige})}_0}= \begin{pmatrix} 1 \\ 0 \\ 1 \\ 1 \\ 0 \\ 1 \end{pmatrix}.$$
+$$\text{z.B. }\ket{a^{(\text{Geige})}_0}= \begin{pmatrix} 1 \\ 0 \\ 1 \\ 1 \\ 0 \\ 1 \end{pmatrix}.$$
 Geige spielt zum Zeitpunkt slice $n=0$, 4 Noten nämnlich jeweils für Frequenzband 1,3,4 und 6, was rein technisch kaum möglich erscheint, aber unser Beispiel hier illustrieren soll. Auf der Gitarre wäre das ohne weiteres möglich.
 
 Es lässt sich zuletzt auch eine Liedmatrix $P$ nur für ein Instrument definieren:
