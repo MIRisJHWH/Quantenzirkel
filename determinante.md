@@ -23,6 +23,8 @@ $$
 
 Es sei hier anzunehmen, dass diese Darstellung (editierte Projektordarstellung, erweiterte Dichtematrizendarstellung) bestehend aus einem/r konstruierten Projektor/Matrix aus einem slice $\ket{x_n}$ mit einem slice $\bra{x_{n+1}}$ überlegen ist, da hiermit deutlich mehr Information 'aufgespannt' werde, als seien einfach nur die Vektoren $\ket{x_n}$, bzw. deren eigentlicher Projektor bzw. deren eigentliche Dichtematrix $\ket{x_n}\bra{x_n}$ verwendet worden.
 
+Das funktioniert nur mit Übergängen: Sonst würden sich die ähnlichen slices einfach statistisch wegheben und der gesamte Ausdruck $\det{(|{P-Q}|)}$ wäre nicht mehr konsistent maximal/minimal. 
+
 
 
 
