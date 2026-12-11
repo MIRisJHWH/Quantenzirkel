@@ -1,3 +1,7 @@
+---
+layout: default
+---
+
 [← Zurück zur Startseite](index.md)
 
 maximize $$\det (P-Q) \rightarrow$$ verschiedenartig
