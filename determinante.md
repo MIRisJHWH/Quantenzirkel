@@ -57,13 +57,9 @@ Geige spielt zum Zeitpunkt slice $n=0$, 4 Noten nämnlich jeweils für Frequenzb
 
 Es lässt sich zuletzt auch eine Liedmatrix $P$ nur für ein Instrument definieren:
 
-$$
-P^{(i)}=\frac{1}{N}\sum^{N-1}_{i=0}S^{(i)}\ket{a_n^{(i)}}\bra{a_{n+1}^{(i)}}(S^{(i)})^T.
-$$
+$$P^{(i)}=\frac{1}{N}\sum^{N-1}_{i=0}S^{(i)}\ket{a_n^{(i)}}\bra{a_{n+1}^{(i)}}(S^{(i)})^T.$$
 Außerdem gilt
-$$
-P=\sum_i^{N-1} P^{(i)}.
-$$
+$$P=\sum_i^{N-1} P^{(i)}.$$
 Man kann also schnell sehen und verstehen, dass die Liedmatrize $P$ auch und zudem aus einzelnen Inatrumentenmatrizen $P^{(i)}$ zusammengesetzt werden kann und ist.
 
 Zuletzt bleibt noch die Frage offen, wie aus einem Vektor wie $\ket{a_0^{\text{Geige}}}$ ein Spektrum entstehen kann: 
