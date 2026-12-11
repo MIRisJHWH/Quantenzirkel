@@ -68,7 +68,7 @@ $$
 P=\sum_i^{N-1} P^{(i)}.
 $$
 
-Man kann also schnell sehen und verstehen, dass die Liedmatrize $P$ auch und zudem aus einzelnen Inatrumentenmatrizen $P^{(i)}$ zusammengesetzt werden kann und ist.
+Man kann also schnell sehen und verstehen, dass die Liedmatrize $P$ auch und zudem aus einzelnen Instrumentenmatrizen $P^{(i)}$ zusammengesetzt werden kann und ist.
 
 Zuletzt bleibt noch die Frage offen, wie aus einem Vektor wie $\ket{a_0^{\text{Geige}}}$ ein Spektrum entstehen kann: 
 
