@@ -4,9 +4,9 @@ layout: default
 
 [← Zurück zur Startseite](index.md)
 
-maxiimum $$\det{(|{P-Q}|)} \rightarrow$$ verschiedenartig
+Großes $$\det{(|{P-Q}|)} \rightarrow$$ verschiedenartig,
 
-minimum $$\det{(|{P-Q}|)} \rightarrow$$ ähnlich
+Kleines $$\det{(|{P-Q}|)} \rightarrow$$ ähnlich.
 
 
 Die Matrizen P bzw. Q sind die Lieder, die durch folgende Darstellung defniniert bzw. beschrieben werden:
