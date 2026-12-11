@@ -9,7 +9,7 @@ maximize $$\det (P-Q) \rightarrow$$ verschiedenartig
 minimize $$\det (P-Q) \rightarrow$$ ähnlich
 
 
-Die Matrizen P bzw. Q sind die Lieder, die durch folgende Darstellung defniniert bzw. beschrieben werden:
+Die Matrizen P bzw. Q sind die Lieder, die durch folgende Darstellung definiert bzw. beschrieben werden:
 
 $$
 P= \frac{1}{N}\sum_{i=0}^{N-1} \ket{x_n} \bra{x_{n+1}} \text{.}
@@ -21,7 +21,7 @@ $$
 Q=\frac{1}{N}\sum_{i=0}^{N-1} \ket{x_n} \bra{x_{n+1}} \text{.}
 $$
 
-Es sei hier anzunehmen, dass diese Darstellung (editierte Projektordarstellung, erweiterte Dichtematrizendarstellung) bestehend aus einem/r konstruierten Projektor/Matrix aus einem slice $\ket{x_n}$ mit einem slice $\bra{x_{n+1}}$ überlegen ist, da hiermit deutlich mehr Information 'aufgespannt' werde, als seien einfach nur die Vektoren $\ket{x_n}$, bzw. deren eigentlicher Projektor bzw. deren eigentliche Dichtematrix $\ket{x_n}\bra{x_n}$ verwendet worden.
+Es sei hier anzunehmen, dass diese Darstellung (editierte Projektordarstellung, erweiterte Dichtematrizendarstellung) bestehend aus einem/r konstruierten Projektor/Matrix aus einem slice $\ket{x_n}$ mit einem slice $\bra{x_{n+1}}$ überlegen ist, da hiermit deutlich mehr Information 'aufgespannt' werde, als seien einfach nur die Vektoren $\ket{x_n}$, bzw. deren eigentlicher Projektor bzw. deren eigentliche Dichtematrix $\ket{x_n}\bra{x_n}$ verwendet worden. Wenn man das äußere Produkt ein und desselben Vektors mit sich selbst bildet, dann enthält die resultierende Matrix $P$ bzw. $Q$ genauso viel Information als verwendete man den einzelnen Vektor (informativ), wohingegen bei der Verwendung des n-ten mit dem (n+1)-ten Vektors die resultierende Matrix zusätzlich Information über die Dynamik des Lieds enthält (Annahme).   
 
 
 
