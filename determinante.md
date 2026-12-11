@@ -30,6 +30,8 @@ Die  $S^{(i)}$ stellen dabei die Instrumente $(i)$ respektive die spektrale Vert
 $$\sum_i^{\text{Instrumente}} S^{(i)} \ket{a^{(i)}},$$
 
 steht für die Kodierung des eigentlichen Signals bzw. Liedes $P$ und $Q$. Über die $\ket{a^{(i)}}$ werden die Instrumente sequentiell gelegt, das meint, dass die $\ket{a^{(i)}}$ zwar eine Momentaufnahme (Fourier-slice) meinen, dass aber erst durch die Sequenz respektive das Instrument $S^{(i)}$, welche/s über den Code $\ket{a^{(i)}}$ gelegt wird, das eigentliche Spektrum $\ket{x_n}$ entsteht.
+
+Die $\ket{a^{(i)}}$ werden 1-0-kodiert, das meint, dass sie im eigentlichen über Theta-Funktionen beschrieben sind und die Ket-Vektoren lediglich beschreiben, ob ein Ton an bzw. aus ist, ob eine Saite, Luftsäule etc. schwingt oder still seht. Denn es verhält sich ja bekanntlich wie folgt. Wenn ein Instrument das a einfach gestrichen spielt, schwingen auch immer alle anderen Töne mit. Jedoch unterscheidet sich das Spektrum des Tons einer Blockflöte entscheidend von dem eines Klaviers. Die $S^{(i)}$ sind daher Matrizen, die für jeden gespielten Ton, der einem Vektor entspricht - 2 Töne gleichzeitig auf einem Instrument sind dann eben halt ein Vektor mit 2 Einträgen ungleich 0 etc. pp. - ein ganzen Spektrum abbilden. Das heißt in der Praxis, dass die $\ket{a^{(i)}}$ Peaks bei den Tönen der scale des Musikstücks enthalten respektive die Patitur, das sind die Noten, die überhautp gespielt werden. 
 	
 	
 	 
