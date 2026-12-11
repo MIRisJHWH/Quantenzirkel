@@ -26,7 +26,9 @@ Wobei gelte. dass
 $$S^{(i)} \ket{a_n^{(i)}}=\ket{x_n}.$$
 
 Die  $S^{(i)}$ stellen dabei die Instrumente $(i)$ respektive die spektrale Verteilung jener dar. Die $\ket{x_n}$ sind die Momentaufnahmen, das meint, die Lieder werden in kleine 'Fourier'-Häppchen unterteilt und die Ket-Vektoren erhalten für Momentaufnahme bspw. $n=100$ die entsprechenden Einträge für den Pegel Schnitt $n=100$. Wenn die Datei in $10^6$ slices unterteilt wird läuft $n$ bis $10^6$. Die Dimensionalität der Vektoren bestimmt die Auflösungen der Frequenzen, wobei jede Dimension für eine charakteristische Frequenz steht. Folgendes:
+
 $$\sum_i^{Instrumente} S^{(i)} \ket{a^{(i)}},$$
+
 steht für die Kodierung des eigentlichen Signals bzw. Liedes $P$ und $Q$. Über die $\ket{a^{(i)}}$ werden die Instrumente sequentiell gelegt, das meint, dass die $\ket{a^{(i)}}$ zwar eine Momentaufnahme (Fourier-slice) meinen, dass aber erst durch die Sequenz respektive das Instrument $S^{(i)}$, welche/s über den Code $\ket{a^{(i)}}$ gelegt wird, das eigentliche Spektrum $\ket{x_n}$ entsteht.
 	
 	
