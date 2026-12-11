@@ -1,8 +1,3 @@
----
-layout: default
-title: Startseite
----
-
 [← Zurück zur Startseite](index.md)
 
 maximize $$ \det (P-Q) \rightarrow $$ verschiedenartig
