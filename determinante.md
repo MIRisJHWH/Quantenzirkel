@@ -52,21 +52,24 @@ $$\ket{a^{(i)}}= \begin{pmatrix} \Theta_1(t) \\ \Theta_2(t) \\ . \\ . \\ . \\ \T
 
 Das sind Theta-Stufenfunktionen. Sie charakterisieren den Notenlauf. Es ist dann aber so, dass  sie falls der Index $n$ wieder in Erscheinung tritt, 'geslict' werden müssten. Denn der Notenlaufvektor $\ket{a^{(i)}}$ kann seinerseits geslict werden. Das sieht dann in der Praxis so aus, dass man einfach die Zeitschritte mit den slices $n$ von oben identifiziert und dann sollte es auch nur Identitäten 1 und 0 geben:
 
-$$\text{z.B. }\ket{a^{(\text{Geige})}_0}= \begin{pmatrix} 1 \\ 0 \\ 1 \\ 1 \\ 0 \\ 1 \end{pmatrix}.$$
+
+$$ \text{z.B. }\ket{a^{(\text{Geige})}_0}= \begin{pmatrix} 1 \\ 0 \\ 1 \\ 1 \\ 0 \\ 1 \end{pmatrix}.$$
 Geige spielt zum Zeitpunkt slice $n=0$, 4 Noten nämnlich jeweils für Frequenzband 1,3,4 und 6, was rein technisch kaum möglich erscheint, aber unser Beispiel hier illustrieren soll. Auf der Gitarre wäre das ohne weiteres möglich.
 
 Es lässt sich zuletzt auch eine Liedmatrix $P$ nur für ein Instrument definieren:
 
-$$P^{(i)}=\frac{1}{N}\sum^{N-1}_{i=0}S^{(i)}\ket{a_n^{(i)}}\bra{a_{n+1}^{(i)}}(S^{(i)})^T.$$
+$$
+P^{(i)}=\frac{1}{N}\sum^{N-1}_{i=0}S^{(i)}\ket{a_n^{(i)}}\bra{a_{n+1}^{(i)}}(S^{(i)})^T.
+$$
 Außerdem gilt
-$$P=\sum_i^{N-1} P^{(i)}.$$
+$$
+P=\sum_i^{N-1} P^{(i)}.
+$$
 Man kann also schnell sehen und verstehen, dass die Liedmatrize $P$ auch und zudem aus einzelnen Inatrumentenmatrizen $P^{(i)}$ zusammengesetzt werden kann und ist.
 
 Zuletzt bleibt noch die Frage offen, wie aus einem Vektor wie $\ket{a_0^{\text{Geige}}}$ ein Spektrum entstehen kann: 
 
-$$S \ket{a_0^{Geige}} = S  \begin{pmatrix} 1 \\ 0 \\ 1 \\ 1 \\ 0 \\ 1 \end{pmatrix} = \begin{pmatrix} s_{11} + s_{13} + s_{14} + s_{16} \\ s_{21} + s_{23} + s_{24} + s_{26} \\ s_{31} + s_{33} + s_{34} + s_{36} \\ . \\ . \\ . \end{pmatrix}.$$
+$$
+S \ket{a_0^{Geige}} = S  \begin{pmatrix} 1 \\ 0 \\ 1 \\ 1 \\ 0 \\ 1 \end{pmatrix} = \begin{pmatrix} s_{11} + s_{13} + s_{14} + s_{16} \\ s_{21} + s_{23} + s_{24} + s_{26} \\ s_{31} + s_{33} + s_{34} + s_{36} \\ . \\ . \\ . \end{pmatrix}.
+$$
 Dabei steht  $s_{11}, s_{21}, s_{31}, ...$ für das Spektrum, das der Ton im Frequenzband 1 erzeugt, $s_{13}, s_{23}, s_{33}, ... $ im Frequenzband 3 etc. pp. . Werden mehrere Töne auf demselben Instrument angeschlagen, so gilt nach diesem Modell, daass sich die spektralen Anteile gerade addieren. Die erste Spalte der Instrumentenmatrix $S^{(i)}$ soll also gerade das Spektrum abbilden, das durch den Ton aus dem ersten Frequenzband des i-ten Instruments entsteht, z.B. c ein gestrichen.
-	
-	 
-	
-	 
