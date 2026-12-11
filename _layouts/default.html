@@ -6,7 +6,8 @@
   <title>{{ page.title | default: site.title }}</title>
 
   <!-- KaTeX für mathematische Formeln (optional, bei Bedarf drinlassen) -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <script>
   window.addEventListener("load", function () {
@@ -15,8 +16,8 @@
         delimiters: [
           { left: "$$", right: "$$", display: true },
           { left: "\\[", right: "\\]", display: true },
-          { left: "$", right: "$", display: false },
-          { left: "\\(", right: "\\)", display: false }
+          { left: "\\(", right: "\\)", display: false },
+          { left: "$", right: "$", display: false }
         ],
         ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code"]
       });
