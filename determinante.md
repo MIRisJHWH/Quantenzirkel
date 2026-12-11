@@ -3,7 +3,6 @@ layout: default
 ---
 
 [← Zurück zur Startseite](index.md)
-
 maximize $$\det (P-Q) \rightarrow$$ verschiedenartig
 
 minimize $$\det (P-Q) \rightarrow$$ ähnlich
@@ -20,6 +19,11 @@ Oder auch Q:
 $$
 Q=\frac{1}{N}\sum_{i=0}^{N-1} \ket{x_n} \bra{x_{n+1}} \text{.}
 $$
+
+Es sei hier anzunehmen, dass diese Darstellung (editierte Projektordarstellung, erweiterte Dichtematrizendarstellung) bestehend aus einem/r konstruierten Projektor/Matrix aus einem slice $\ket{x_n}$ mit einem slice $\bra{x_{n+1}}$ überlgen ist, da hiermit deutlich mehr Information 'aufgespannt' werde, als seien einfach nur die Vektoren $\ket{x_n}$, bzw. deren eigentlicher Projektor bzw. deren eigentliche Dichtematrix $\ket{x_n}\bra{x_n}$ verwendet worden.
+
+
+
 
 Wobei gelte. dass
 
