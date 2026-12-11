@@ -6,7 +6,7 @@ layout: default
 
 Großes $$\det(|{P-Q}|) \rightarrow$$ verschiedenartig,
 
-Kleines $$\det(|{P-Q}|)} \rightarrow$$ ähnlich.
+Kleines $$\det(|{P-Q}|) \rightarrow$$ ähnlich.
 
 
 Die Matrizen P bzw. Q sind die Lieder, die durch folgende Darstellung defniniert bzw. beschrieben werden:
