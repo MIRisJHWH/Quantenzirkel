@@ -1,7 +1,6 @@
 ---
 layout: default
 ---
-
 [← Zurück zur Startseite](index.md)
 
 # Quantenmechanik
