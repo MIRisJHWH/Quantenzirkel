@@ -4,7 +4,8 @@ layout: default
 
 [← Zurück zur Startseite](index.md)
 
-maximize $$\det (P-Q) \rightarrow$$ verschiedenartig \\
+maximize $$\det (P-Q) \rightarrow$$ verschiedenartig
+
 minimize $$\det (P-Q) \rightarrow$$ ähnlich
 	
 			
