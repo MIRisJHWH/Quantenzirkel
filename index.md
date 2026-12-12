@@ -11,3 +11,4 @@ Hier findest du meine Themen und Kapitel im Überblick:
 * [Determinant-Quotientensatz](determinante.md)
 * [Gram-Matrix](AIGRAM.md)
 * [Lernstruktur-Quantenmechanik](lernstruktur.md)
+* [Quantenparallelismus](Quantenparallelismus.md)
