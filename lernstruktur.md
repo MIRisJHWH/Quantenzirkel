@@ -18,6 +18,8 @@ oben dargestellt ist eine Wahrscheinlichkeitsamplitude wie wir sie ähnlich find
 
 Ein abstraktes Beispiel soll veranschaulichen wie es gemeint ist; es handelt sich um eine mit Inkscape erstellete Grafik.
 
+[Datentensor](Datentensor.svg)
+
 
 
 
