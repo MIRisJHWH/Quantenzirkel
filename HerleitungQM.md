@@ -2,8 +2,6 @@
 layout: default
 title: Kapitel 1
 ---
-[← Zurück zur Startseite](index.md)
-
 # Quantenmechanik
 
 Als erstes möchte ich den Energie- bzw. den Impulsoperator aus der Kinematik herleiten.
