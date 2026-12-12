@@ -13,4 +13,3 @@ Hier findest du meine Themen und Kapitel im Überblick:
 * [Quantenparallelismus](Quantenparallelismus.md)
 * [Quantenmusik](Quantenmusik.md)
 * [Eigenschaften](Eigenschaften.md)
-* 
