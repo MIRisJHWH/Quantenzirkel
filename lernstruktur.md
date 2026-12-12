@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Kapitel 3
+title: Kapitel 4
 ---
 
 Es ist jetzt so, dass für die Pipeline eine geeignete Lernstruktur etabliert werden soll. Dafür wird der Einfachheit halber angenommen, dass die Befragung lediglich über 0en und 1en läuft: Der Befragte soll lediglich entscheiden, die bereitgestellten Lieder sind sich ähnlich bzw. unähnlich und keine Werte dazwischen.
