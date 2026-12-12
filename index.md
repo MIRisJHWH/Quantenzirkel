@@ -9,4 +9,5 @@ Hier findest du meine Themen und Kapitel im Überblick:
 
 * [Herleitung_Quantenmechanik](HerleitungQM.md)
 * [Determinant-Quotientensatz](determinante.md)
-* [Gram-Matrxi](AIGRAM.md)
+* [Gram-Matrix](AIGRAM.md)
+* [Lernstruktur-Quantenmechanik](lernstruktur.md)
