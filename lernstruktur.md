@@ -16,6 +16,8 @@ $$=\braket{A\vert A} + \braket{A\vert C} + \braket{B\vert A} + \braket{B\vert C}
 
 oben dargestellt ist eine Wahrscheinlichkeitsamplitude wie wir sie ähnlich finden könnten. Die einzelnen Amplituden können gemessen/erfragt werden. Der Datensatz gibt Aufschluss darüber, welche Werte 0 oder 1 die entsprechenden Amplituden besitzen. Oben wird die Interferenz dargestellt, wie zwei Lieder interferieren könnten und das jeweilige Ergebnis.
 
+Ein abstraktes Beispiel soll veranschaulichen wie es gemeint ist; es handelt sich um eine mit Inkscape erstellete Grafik.
+
 
 
 
