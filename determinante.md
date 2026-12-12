@@ -1,5 +1,6 @@
 ---
 layout: default
+title: Kapitel 2
 ---
 
 [← Zurück zur Startseite](index.md)
