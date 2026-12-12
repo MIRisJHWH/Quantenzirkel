@@ -2,7 +2,6 @@
 layout: default
 title: Kapitel 1
 ---
-
 [← Zurück zur Startseite](index.md)
 
 # Quantenmechanik
