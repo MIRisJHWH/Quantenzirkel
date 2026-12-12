@@ -2,7 +2,6 @@
 layout: default
 title: Kapitel 3
 ---
-
 [← Zurück zur Startseite](index.md)
 
 Als erstes wird die Gram-Matrix aufgestellt. In der Quantenmechanik werden seit jeher Betragsquadrate verwendet und zur besseren Veranschaulichung werde ich sie auch hier bei dieser Gram-Matrix verwenden:
