@@ -2,7 +2,6 @@
 layout: default
 title: Kapitel 2
 ---
-
 [← Zurück zur Startseite](index.md)
 
 Großes $$\det(\lvert{P-Q}\rvert) \rightarrow$$ verschiedenartig,
