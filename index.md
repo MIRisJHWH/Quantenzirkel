@@ -12,3 +12,5 @@ Hier findest du meine Themen und Kapitel im Überblick:
 * [Lernstruktur-Quantenmechanik](lernstruktur.md)
 * [Quantenparallelismus](Quantenparallelismus.md)
 * [Quantenmusik](Quantenmusik.md)
+* [Eigenschaften](Eigenschaften.md)
+* 
