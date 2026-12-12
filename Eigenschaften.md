@@ -21,6 +21,9 @@ Genausp kann man überlegen und sagen, dass wir nun Messgrößen suchen, die uns
 
 Die Idee war es nun einen gemeinsamen abstrakten Hilbertraum zu finden, der aus Daten der Sprache als auch Daten der Musik aufgespannt wird.
 
-Und dafür lässt sich ähnlich wie im Kapitel 
+Und dafür lässt sich ähnlich wie in Kapitel 6: [Quantenmusik](Quantenmusik.md), ein Vektor finden, der das ganze zuverlässig beschreiben soll. Und es sieht nun so aus, dass genauso gut ein Operator als Dummie für das Lied dienen könnte. Das bleibt für die weitere Diskussion offen.
 
+Es stellt sich also auch und zudem die Frage, welches Framework für Musik am besten passt. Hiermit postuliere ich, dass quantenmechanische Prinzipien überall in der Natur zu finden sind, wie in der Musik. Es geht jetzt nun viel mehr darum, das zu extrahieren, was tatsächlich quantenmeschanisch ist und einen eventuellen Quantenvorteil auszunutzen, was ein Quantencomputer bewerkstelligen kann. Und den anderen Teil, der nicht quantenmechanisch ist mit dem Teil der qunatenmechanisch ist zu fusionieren. Es sind alle Ansätze denkbar. Es ist ja auch so, dass es denkbar sei, es gäbe Dinge, die wir mit unserer Sprache nicht zu beschreiben vermögen. Vielleicht gibt es daher ein Framework bzw. eine Theorie also ein System, das diese Dinge fassen und beschreiben kann. Zum Beispiel, wenn wir die Therien verschiedener Wissenschaften miteinander verschmelzen. Die Quantenmechanik kann hier als Ausgangspunkt dienen.
+
+Das Lied als Zustand eines Systems bestehend aus verschiedenen Messgrößen respektive Eigenschaften, die das System Musik vollständig beschreiben. Die Eigenschaften bildeten den v.S.k.O. .
 
