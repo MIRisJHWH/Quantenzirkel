@@ -15,5 +15,5 @@ $$G =
 				.				 &							    &   &   & . 
 	\end{pmatrix}.$$
 	
-$\lvert \braket{a|b} \rvert^2$ ist die Wahrscheinlichkeit ein System, das sich im Zustand $\ket{a}$ befindet, doch noch im Zustand $\ket{b}$ vorzufinden. Man spricht auch von einem Überlapp! Der Zustand $\ket{b}$ hat einen Anteil bzw. einen Überlapp an $\ket{a}$. Es ist also nicht so, dass sich die beiden Zustände $\ket{a}$ und $\ket{b}$ maximal unterscheiden.
+$\lvert \braket{a\vert b} \rvert^2$ ist die Wahrscheinlichkeit ein System, das sich im Zustand $\ket{a}$ befindet, doch noch im Zustand $\ket{b}$ vorzufinden. Man spricht auch von einem Überlapp! Der Zustand $\ket{b}$ hat einen Anteil bzw. einen Überlapp an $\ket{a}$. Es ist also nicht so, dass sich die beiden Zustände $\ket{a}$ und $\ket{b}$ maximal unterscheiden.
 
