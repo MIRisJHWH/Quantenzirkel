@@ -14,3 +14,4 @@ Hier findest du meine Themen und Kapitel im Überblick:
 * [Quantenmusik](Quantenmusik.md)
 * [Eigenschaften](Eigenschaften.md)
 * [Musikkreationen](Musikkreationen.md)
+* [Musikbearbeitung](Musikbearbeitung.md)
