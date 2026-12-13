@@ -67,3 +67,11 @@ Es muss also möglich sein, dem (Quanten-)Computer eine if-Abfrage aufzuzwängen
 Wenn ja: Füge die slices zusammen und merke dir das Ergebnis. Prüfe von nun an das zusammengefügte Fourier-Slice auf Übereinstimmung mit anderen Liedern.
 Wenn nein: Das Fourier-Slice ist zu komplex, der musikalische Abschnitt ist zu lang bzw. es kommt so nur einmal vor. Merke dir das Slice und prüfe mit diesem nun andere Lieder. Es ist vollkommen.
 Die Idee ist es nun, die gesamte hier beschriebene Mathematik bzw. besser Informatik in Übereinstimmung mit der Datenbank zu bringen. Eine enorme Anzahl von Fourier-Slices aus allen Liedern und mit hoher Auflösung wird in Superposition gebracht und nacheinander auf die Daten projiziert. Und dabei wird halt der obige Algorithmus angewendet. So weit bin ich noch nicht!
+
+Um das noch zu präzisieren:
+Es ließe sich ein Zustand präparieren, der die Slices als Superposition darstellte:
+
+Superposition
+$$\sum_{i=1}^N \ket{\xi_i}=\sum_{i=1}^N \sum_{k=0}^{M-1} a_k^{(i)} \ket{ki}.$$
+Dabei sind die Ket-Vektoren $\ket{i}$ dafür zuständig die Abtastung entsprechend zu steuern. 
+Man hat dann für $\ket{i}$ eine zeitliche Komponente und der Gedanke ist es, alle Signale addieren zu können. 
