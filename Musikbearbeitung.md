@@ -33,7 +33,9 @@ Man kann es auch wie folgt angehen:
 Wenn wir von einzelnen Tönen, über samples bis hin zu ganzen Liedern gehen, es hierarchisch aufbauen. Denn es gilt, dass die Lieder aus samples zusammengesetzt sind und samples wiederum aus Tönen. Es gibt große 'sampling'-Datenbanken, die verwendet werden könnten. Lieder gibt es ohnehin zu Hauf. Im ersten Prozessschhritt erkenne der Computer die Matrixelemente $M$; $N$; $L$:
 
 $$\ket{\psi_i} = \sum_k M_{ik} \ket{\text{rohling}_k}\text{, Töne supervised}$$
+
 $$\ket{\chi_i} = \sum_k N_{ik} \ket{\psi_k}\text{, samples supervised}$$
+
 $$\ket{\xi_i} = \sum_k L_{ik} \ket{\chi_k}\text{, Lieder supervised}.$$
 
 Links stehen die zusammengesetzten Spektren und die Ket-Vektoren rechts sind die Bausteine auf denen alles aufbaut. Man kann es sich so vorstellen, dass im ersten Schritt Samples aus Rohlingen gebaut werden. Rohlinge sind in diesem Fall einzelne Töne. Es wird dabei ein anderes Verfahren als oben angewendet, wobei dem gemäß auch ein lineares Gleichungssystem aufgestellt wird, das zunächst bezüglich der 
