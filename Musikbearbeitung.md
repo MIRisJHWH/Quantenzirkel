@@ -39,7 +39,7 @@ $$\ket{\chi_i} = \sum_k N_{ik} \ket{\psi_k}\text{, samples supervised}$$
 $$\ket{\xi_i} = \sum_k L_{ik} \ket{\chi_k}\text{, Lieder supervised}.$$
 
 Links stehen die zusammengesetzten Spektren und die Ket-Vektoren rechts sind die Bausteine auf denen alles aufbaut. Man kann es sich so vorstellen, dass im ersten Schritt Samples aus Rohlingen gebaut werden. Rohlinge sind in diesem Fall einzelne Töne. Es wird dabei ein anderes Verfahren als oben angewendet, wobei dem gemäß auch ein lineares Gleichungssystem aufgestellt wird, das zunächst bezüglich der 
-`$\ket{\text{rohling}_k}$`
+$`\ket{\text{rohling}_k}`$
 gelöst werde. Ein Trainer verfolgt die Prozedur und entscheidet, ob der Algorithmus die rohen Töne richtig dem sample zugeordnet hat. Die Matrixelemente können so gesehen als Modifizierung gesehen werden; wie kann der unverzerrte Ton einer E-Gitarre modifiziert werden, sodass ein sample entsteht. Das löst genau das Problem von oben mit der Gitarre, der Trompete und der Bassdrum, die durch den Algorithmus beliebig zusammengesetzt bzw. zusammengewürfelt werden könnten. Wir besitzen z.B. einen Ton 
 $`\ket{\text{rohling}_k}`$
 , der eingespielt wurde bspw. im Sinne des MIR Music Information Retrieval; es werden Matrixelemente gesucht, die aus dem Rohling ein sample erzeugen. Es kann nur mit Modifizierung funktionieren, weil es bei weitem nicht so viele samples wie Lieder gibt bzw. so viele Ton-Rohlinge wie samples. Die gefundenen Matrixelemente $M$,
