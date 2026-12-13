@@ -12,4 +12,4 @@ Zur Musikbearbeitung ist es zielführend, wenn das Fourierslice als Wellenvektor
 
 $$\ket{\psi_i} = \sum^{N-1}_j a_j \ket{j}$$
 
-dargestellt wird.
+dargestellt wird. In dieser Formel sind die Einträge des Wellenvektors $$\ket{\psi_i}$$ gerade die Pegel des klassischen Fouriersignals bzw. eines Schnitts $i$. Über die $j$ wird summiert, sodass die Basisvektoren $$\ket{0}, \ket{1}, \ket{2}, \ket{3}, ...$$ die Auflösung des Signals bestimmen. Ist die Frequenz also in 1000 Werte unterteilt, läuft $j$ bis 999.
