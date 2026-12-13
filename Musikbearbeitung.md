@@ -22,7 +22,7 @@ wobei die Slicedicke respektive die Größe des maximalen Parameters $i_{max}$ b
 
 $$m_{11} \ket{\text{Gitarre}} + m_{12} \ket{\text{Gesang}} + m_{13} \ket{\text{Trompete}} + ... = \ket{\psi_1}$$
 
-Die $m_{ij}$ bestimmen hierbei die Anzahl der Widerholungen eines Instrumentalteils, z.B. in dem Song kommt 100 mal das c ein gestirchen auf der Gitarre vor. Dann wäre für die Slicedicke 1 $m_{11}=100$. Damit das so funktionieren kann, muss es eine Datenbank geben, die groß genug ist und alles enthält. Vom leisesten Ton bis zum kompliziertesten Riff.
+Die $m_{ij}$ bestimmen hierbei die Anzahl der Wiederholungen eines Instrumentalteils, z.B. in dem Song kommt 100 mal das c ein gestirchen auf der Gitarre vor. Dann wäre für die Slicedicke 1 $m_{11}=100$. Damit das so funktionieren kann, muss es eine Datenbank geben, die groß genug ist und alles enthält. Vom leisesten Ton bis zum kompliziertesten Riff.
 
 Doch halt! Es naht Rettung. 
 
