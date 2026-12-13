@@ -78,4 +78,4 @@ Man hat dann für $\ket{i}$ eine zeitliche Komponente und der Gedanke ist es, al
 
 Was in der fogelnden Darstellung gipfelt; alle daten sind diskretisiert und es gilt nur, ist die Koordinate innerhalb trägt sie zur Superposition bei, ist sie außerhalb nicht gleich 0.
 
-<img "sounddiscretization.svg" style="transform: rotate(90deg); margin: 40px auto; display: block;">
+<img src="sounddiscretization.svg" style="transform: rotate(90deg); margin: 40px auto; display: block;">
