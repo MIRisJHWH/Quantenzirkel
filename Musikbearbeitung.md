@@ -9,9 +9,9 @@ Ich dachte auch dabei daran, das Feld respektive das Spektrum zu kodieren und qu
 In diesem Beispiel wäre der Weg, den die klassischen Daten im zweidimensionalen (Fourierspektrum) bilden, eindeutig und führt dazu, allgemeinhin fouriertransforrmative Daten, also alle Daten, die sich fouriertransformieren lassen, quantentechnisch zu erfassen. Im nächsten Schritt geht es dann darum, Berechnungen wie ein neuronales Netzwerk auf die Daten anzuwenden.
 
 Zur Musikbearbeitung ist es zielführend, wenn das Fourierslice als Wellenvektor 
-$$
-\ket{\psi_i} = \sum^{N-1}_j a_j \ket{j}
-$$
+
+$$\ket{\psi_i} = \sum^{N-1}_j a_j \ket{j}$$
+
 dargestellt wird. In dieser Formel sind die Einträge des Wellenvektors $$\ket{\psi_i}$$ gerade die Pegel des klassischen Fouriersignals bzw. eines Schnitts $i$. Über die $j$ wird summiert, sodass die Basisvektoren $$\ket{0}, \ket{1}, \ket{2}, \ket{3}, ...$$ die Auflösung des Signals bestimmen. Ist die Frequenz also in 1000 Werte unterteilt, läuft $j$ bis 999.
 
 Jetzt geht es weiter; die Lösung des Algorithmus bzw. der Maschine wird durch ein lineares Gleichungssystem dargestellt.
