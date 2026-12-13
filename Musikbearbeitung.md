@@ -78,4 +78,6 @@ $$\sum_{i=1}^N \ket{\xi_i}=\sum_{i=1}^N \sum_{k=0}^{M-1} a_k^{(i)} \ket{ki}.$$
 Dabei sind die Ket-Vektoren $\ket{i}$ dafür zuständig die Abtastung entsprechend zu steuern. 
 Man hat dann für $\ket{i}$ eine zeitliche Komponente und der Gedanke ist es, alle Signale addieren zu können.
 
-Was in der fogelnden Darstellung gipfelt; alle daten sind diskretisiert und es gilt nur, ist die Koordiante 
+Was in der fogelnden Darstellung gipfelt; alle daten sind diskretisiert und es gilt nur, ist die Koordinate innerhalb trägt sie zur Superposition bei, ist sie außerhalb nicht gleich 0.
+
+[Sounddiskretisierung](sounddiscretization.svg)
