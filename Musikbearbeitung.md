@@ -29,7 +29,9 @@ Doch halt! Es naht Rettung.
 Wenn es doch möglich wäre, fertig aufgenommene Lieder als Grundbasis für die, wie ich es hier nenne 'Samples', zu verwenden. Ein 'Sample' wäre z.B. $\ket{\text{Gitarre}}$. Es handelt sich also auch hier um einen lernenden Algorithmus, der in irgendeiner Form Lieder zerstückelt und die einzelnen Parts in vielfältiger Auflösung respektive Slicedicke abspeichert. Der Algortihmus muss außerdem unterscheiden können, wie er im einzelnen die 'Samples' zusammenführt. Denn er kann ja nicht den Gitarrenpart beliebig klein zerstückeln und dann einen Teil von Trompete zusammenmischen, um dann Bassdrum zu erhalten.
 
 Man kann es auch wie folgt angehen:
-Wenn wir von einzelnen Tönen, über samples bis hin zu ganzen Liedern gehen, es hierarchisch aufbauen. Denn es gilt, dass die Lieder aus samples zusammengesetzt sind und samples wiederum aus Tönen. Es gibt große 'sampling'-Datenbanken, die verwendet werden könnten. Lieder gibt es ohnehin zu Hauf. Im ersten Prozessschhritt erkenne der Computer die Matrixelemente $M$; $N$; $L$:
+Wenn wir von einzelnen Tönen, über samples bis hin zu ganzen Liedern gehen, es hierarchisch aufbauen. Denn es gilt, dass die Lieder aus samples zusammengesetzt sind und samples wiederum aus Tönen. Es gibt große 'sampling'-Datenbanken, die verwendet werden könnten. Lieder gibt es ohnehin zu Hauf. Im ersten Prozessschhritt erkenne der Computer die Matrixelemente $M$;
+$N$;
+$L$:
 
 $$\ket{\psi_i} = \sum_k M_{ik} \ket{\text{rohling}_k}\text{, Töne supervised}$$
 
