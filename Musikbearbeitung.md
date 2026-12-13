@@ -9,7 +9,7 @@ Ich dachte auch dabei daran, das Feld respektive das Spektrum zu kodieren und qu
 In diesem Beispiel wäre der Weg, den die klassischen Daten im zweidimensionalen (Fourierspektrum) bilden, eindeutig und führt dazu, allgemeinhin fouriertransforrmative Daten, also alle Daten, die sich fouriertransformieren lassen, quantentechnisch zu erfassen. Im nächsten Schritt geht es dann darum, Berechnungen wie ein neuronales Netzwerk auf die Daten anzuwenden.
 
 Zur Musikbearbeitung ist es zielführend, wenn das Fourierslice als Wellenvektor 
-$$
-\ket{\psi_i} = \sum^{N-1}_j a_j \ket{j}
-$$
+
+$$\ket{\psi_i} = \sum^{N-1}_j a_j \ket{j}$$
+
 dargestellt wird.
