@@ -66,3 +66,11 @@ Fraktale Geometrie!
 Anschaulich bedeutet das:
 
 <img src="pisqrt2.jpg" alt="Darstellung von Pi gleich Wurzel 2" style="display: block; margin: 20px auto; max-width: min(100%, 480px); height: auto;">
+
+Es ging auch um das Soliton, bei dem der wellenartige und der teilchenartige Charakter perfekt ausgewogen vorherrschen. 
+
+Ich knüpfe bei Kapitel 1  : [Herleitung\_Quantenmechanik](HerleitungQM.md) an, es galt, gelte und gilt:
+
+$$E=\frac{1}{\mathrm{i}}\int m \omega v^2 \mathrm{d}t,$$
+
+$$\Rightarrow m\omega v^2= \text{const}.$$
