@@ -65,4 +65,4 @@ Fraktale Geometrie!
 
 Anschaulich bedeutet das:
 
-<img src="pisqrt2.jpg" alt="Darstellung von Pi gleich Wurzel 2" style="margin: 20px auto; display: block;">
+<img src="pisqrt2.jpg" alt="Darstellung von Pi gleich Wurzel 2" style="display: block; margin: 20px auto; max-width: min(100%, 480px); height: auto;">
