@@ -76,6 +76,22 @@ $$\sum_{i=1}^N \ket{\xi_i}=\sum_{i=1}^N \sum_{k=0}^{M-1} a_k^{(i)} \ket{ki}.$$
 Dabei sind die Ket-Vektoren $\ket{i}$ dafür zuständig die Abtastung entsprechend zu steuern. 
 Man hat dann für $\ket{i}$ eine zeitliche Komponente und der Gedanke ist es, alle Signale addieren zu können.
 
-Was in der fogelnden Darstellung gipfelt; alle daten sind diskretisiert und es gilt nur, ist die Koordinate innerhalb trägt sie zur Superposition bei, ist sie außerhalb nicht gleich 0.
+Was in der folgenden Darstellung gipfelt; alle daten sind diskretisiert und es gilt nur, ist die Koordinate innerhalb trägt sie zur Superposition bei, ist sie außerhalb nicht - gleich 0.
 
 <img src="sounddiscretization.svg" style="transform: rotate(90deg); margin: 40px auto; display: block;">
+
+$$\ket{\psi} = \sum_{ijk} C_{ijk} \ket{ijk}\text{ mit } C_{ijk} \in \{0,1\}$$
+
+Aber was bedeutet es, wenn jetzt alle Achsen diskretisiert werden? Man kann sich die aneinander gehängten Fourier-Spektren wie einen Schlauch vorstellen, wobei das $\ket{ijk}$ lediglich dafür zuständig ist, die Zustände in Superposition bringen zu können. Der Weg ist es, die klassischen Daten erst einmal in Quantendaten umzuwandeln, sprich aus den klassischen Werte-Tripeln (Frequenz, Amplitude, Zeit) einen Vektor zu generieren, der alle Werte-Tripel eines Songs enthält und zwar als Superposition. Somit wird das Superpositionsprinzip der Quantenmechanik perfekt ausgenutzt. Es gelte dann wieder wie oben, o.B.d.A. :
+
+$$\ket{\text{Trompete}} = \sum_{ijk} C^{\text{Trompete}}_{ijk} \ket{ijk},$$
+
+$$\ket{\text{Triangle}} = \sum_{ijk} C^{\text{Triangle}}_{ijk} \ket{ijk},$$
+
+$$M \begin{pmatrix} \ket{\text{Trompete}} \\ \ket{\text{Triangle}} \\ . \\ . \\ . \end{pmatrix} = M \begin{pmatrix} \sum_{ijk} C^{\text{Trompete}}_{ijk} \ket{ijk} \\ \sum_{ijk} C^{\text{Triangle}}_{ijk} \ket{ijk} \\ . \\ . \\ . \end{pmatrix} = \begin{pmatrix} \ket{\psi_1} \\ \ket{\psi_2}  \\ . \\ . \\ . \end{pmatrix}.$$
+
+Zur Veranschaulichung für die erste Zeile gelte:
+
+$$m_{11} \sum_{ijk} C^{\text{Trompete}}_{ijk} \ket{ijk} + m_{12} \sum_{ijk} C^{\text{Triangle}}_{ijk} \ket{ijk} +  ... = \ket{\psi_1}.$$
+
+Fraglich ist nachwievor wie der (Quanten-)Computer spürt, an welcher Stelle des Songs er die $\ket{\text{Trompete}}$ etc. setzen soll. 
