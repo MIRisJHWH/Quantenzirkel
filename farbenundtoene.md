@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Startseite
+title: Kapitel 11
 ---
 # Farben und Töne
 Farben und Töne entstehen in unseren Köpfen, wenn wir also der Frage nachgehen wollen, was genau der Zusammenhang zwischen Farben und Tönen ist, hilft es ungemein sich von Standpunkt der Information zu nähern.
