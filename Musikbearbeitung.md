@@ -128,3 +128,6 @@ Das Modell soll gegen 3 Werte streben:
 Führt über eine Extremalwertaufgabe + Cost-function
 
 zum DEEP LEARNING
+
+Abstrahiert bzw. konzeptionell bedeutet das für das Quantencomputing:
+Der Operator bzw. der Schaltkreis ist die Messgröße!!! In meinem Fall das Instrument also die Klangquelle. Außerdem bedeuten die Eigenwerte des Schaltkreises/Operators die Messwerte sprich Klavier, Gesang, etc. pp. und die Eigenvektoren die jeweiligen Spuren. Der Input ist das Lied. Also: Man weiß sofort, welches Instrument vorkommt und die eigentliche sounddatei (Spektogramm) liegt im Phasenraum als Punkt vor. Das wiederum bedeutet, der Raum, der durch die Messgröße/den Schaltkreis vollständig beschrieben werden muss (v.S.k.O.), gibt den sound vollständig wieder! Denn die Basis ist eine vollständige Basis zur Heranziehung der Beschreibung aller Musikalien der Datenbank. Die verschiedenen Aspekte, Basis, Raum, Observable, Eigenvektoren, Eigenwerte, Instrumente, Klangquellen, Spektrogramme hängen also in komplexer Art und Weise miteinander zusammen. 
