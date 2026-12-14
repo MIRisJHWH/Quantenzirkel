@@ -115,3 +115,16 @@ Das Ergebnis der Projektion $\ket{\text{sample 1}}\braket{\text{sample 1}\vert \
 $$Y=\braket{\psi \vert \text{sample 1}}\braket{\text{sample 1}\vert \psi},$$
 
 wie viel Anteil hat der Überlapp am Lied. Dieser Wert $Y$ kann entlang der Zeitachse $\ket{k}$ maximiert werden, wodurch erzielt wird, dass im Falle, dass er 1 wird (inklusivierend eines Normierungsfaktors) das sample 1 tatsächlich im Lied $\psi$ zu finden ist.
+
+Für die allgemeine Betrachtung (architektonisch) gelte meine Hypothese:
+Das Modell soll gegen 3 Werte streben:
+
+-wenige Klangquellen
+
+-maximale Überlappung
+
+-maximale Euphonie
+
+Führt über eine Extremalwertaufgabe + Cost-function
+
+zum DEEP LEARNING
