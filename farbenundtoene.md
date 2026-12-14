@@ -26,3 +26,9 @@ Man denke,der Algorithmus ließe sich auch mit Rohdaten füttern, nämlich Bilde
 $$\ket{\psi}= C_{xy} \ket{x}\ket{y},$$
 
 Pixels: schwarz, weiß! Angelehnt an den Kapitel 9 : [Musikbearbeitung](Musikbearbeitung.md), $\ket{\psi}=\sum_{ij}C_{ij}\ket{ij}.$
+
+Ich habe eine eigene Farblehre entwickelt, die auf den Farbzusammenhängen des Regenbogens beruht. Ich habe sie jetzt nicht griffbereit, aber es geht darum, dass es Farbhierarchien gibt.
+
+Genom, Gehirn und Psyche sind Unterräume eines größeren Raums. Man könnte den Raum 'Mensch' nennen. Wahrscheinlich gibt es noch weitere Unterräume. Der Algorithmus kann über eine Spektralzerlegung/Hauptkomponentenanalyse diese Räume bestimmen.
+
+Zu Tanz und Bewegung und der Information; es gibt 'gute' und 'schlechte' Bewegungen. Das hat etwas damit zu tun, was als schön empfunden wird. Was ist Schönheit? Die guten Bewegungen sind zugleich die gesunden, das meint, dass der Tanz ohne Verletzungen von statten geht.
