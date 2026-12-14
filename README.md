@@ -9,6 +9,8 @@ Hier möchte ich jeden Schritt nachvollziehen und den Weg dokumentieren.
 
 Es werden viele Formeln fallen und Grafiken werden eingefügt.
 
+Es soll auch als Sammlung meiner Notizen dienen, sodass ich sie alle an einem Ort parat und greifbar bzw. wiederauffindbar habe mit maximalem Wert an Ordnung bzw. Ordentlichkeit und Übersicht.
+
 
 Mit freundlichen Grüßen
 Nicolas Bachstädter
