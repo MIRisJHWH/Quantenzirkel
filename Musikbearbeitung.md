@@ -95,3 +95,23 @@ Zur Veranschaulichung für die erste Zeile gelte:
 $$m_{11} \sum_{ijk} C^{\text{Trompete}}_{ijk} \ket{ijk} + m_{12} \sum_{ijk} C^{\text{Triangle}}_{ijk} \ket{ijk} +  ... = \ket{\psi_1}.$$
 
 Fraglich ist nachwievor wie der (Quanten-)Computer spürt, an welcher Stelle des Songs er die $\ket{\text{Trompete}}$ etc. setzen soll. 
+
+Es müsste eine Art Schleife mit if-Abfrage geführt werden - wieder im Quantenparallelismus wie oben beschrieben. Die $\ket{\text{Trompete}}$ etc. ist ja erstmal fest gesetzt, das meint, die $C_{ijk}$ navigieren so, als ob jedes 'Sample' bzw. jeder Ton-Rohling für sich genommen stünde. Jedes 'Sample' und jeder Ton-Rohling beginnen bei $C_{000} \ket{000}$ und erhalten dann einen Eintrag ungleich 0 für ein Ensemble $(i,j,k) (k=0)$. Einfach weil die Aufnahme bei $(k=0)$ beginnt. Innerhalb eines Lieds liegt das Tonmaterial jedoch keineswegs am Anfang. Das eine Lick beginnt später als der erste Ton und manche Akkorde erscheinen erst am Ende. Das bedeutet $\ket{ij}$ sind statisch zu betrachten, denn die Skala (Frequenz, Amplitude) ist immer dieselbe und ist für jedes Tonmaterial gleich auszurichten. Werden zwei Fourier-Slices addiert und ein Quant trifft auf das andere (der index k wird herausgeschoben): 
+
+$$\ket{12}+\ket{12} = 2 \ket{12},$$
+
+Sieht man, dass es so keinen Sinn ergibt!!!
+
+Jedoch ließe sich evtl. mit Projektoren arbeiten (ohne k jetzt):
+
+$$\Rightarrow \ket{\psi} = \sum_{ij} C_{ij} \ket{ij},$$
+
+$$\ket{\text{sample 1}} = \sum_{ij} A_{ij} \ket{ij},$$
+
+$$\ket{\text{sample 1}}\braket{\text{sample 1}\vert \psi} = \sum_{ijkl} A_{ij} C_{kl} \braket{ij \vert kl}(\sum_{ij} A_{ij} \ket{ij}) = \sum_{(i,j)=(k,l)} A_{ij} \ket{ij} = \sum_{(i,j)=(k,l)} C_{ij} \ket{ij}.$$
+
+Das Ergebnis der Projektion $\ket{\text{sample 1}}\braket{\text{sample 1}\vert \psi}$ ist also gerade der Überlapp der Spektorgramme $(\text{sample 1}, \psi)$ und ergibt wieder ein Spektorgramm im Sinne der obigen Grafik. Damit ließe sich evtl. arbeiten, denn der Überlapp lässt sich wieder mit den ursprünglichen Spektogrammen vergleichen:
+
+$$Y=\braket{\psi \vert \text{sample 1}}\braket{\text{sample 1}\vert \psi},$$
+
+wie viel Anteil hat der Überlapp am Lied. Dieser Wert $Y$ kann entlang der Zeitachse $\ket{k}$ maximiert werden, wodurch erzielt wird, dass im Falle, dass er 1 wird (inklusivierend eines Normierungsfaktors) das sample 1 tatsächlich im Lied $\psi$ zu finden ist.
