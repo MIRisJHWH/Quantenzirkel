@@ -22,3 +22,47 @@ $$\text{dt}=0 \Rightarrow \frac{\text{d}s}{\text{dt}}\rightarrow \infty \ne v$$
 $$\text{dt}=0 \Rightarrow \frac{\text{d}v}{\text{dt}} \rightarrow \infty \ne a$$
 
 Ich kann es mir regelrecht vorstellen, weiß aber noch nicht weiter wohin es mich führt.
+
+Zeit als eine [Art] Dimension.
+
+$$s=A\exp^{i\omega t},$$
+
+alles schwingt,
+
+alles diskretisiert.
+
+$$a \pi^2= c \pi =s$$
+
+Die sind dann alle drei konstant. 
+
+Es müsse also Licht einer ausgezeichneten Wellenlänge geben.
+
+Weg und Zeit,
+
+Geschwindikgeit und Zeit,
+
+Beschleunigung und Zeit entkoppelt!
+
+Für das Photon, das sich auf einer Kreisbahn bewegt, gilt $a=0$ ($p=\mathrm{i} \hbar \partial_x$!).
+
+Auf der anderen Seite gilt, dass $mc^2=0$, also die Masse in Ruhe gleich 0 ist.
+
+Auch spannend:
+
+Im Bezugssystem eines Photons gelte:
+
+$$\frac{\text{Umfang}}{\text{Ducthmesser}}= \sqrt{2},$$
+
+Der Raum streckt sich Kreis-/Kugelartig.
+
+Das Photon erfahre in seinem Bezugssystem eine Beschleunigung.
+
+Aha!
+
+Es ist also kein Inertialsystem.
+
+Fraktale Geometrie! 
+
+Anschaulich bedeutet das:
+
+<img src="pisqrt2.jpg" style="margin: 40px auto; display: block;">
