@@ -71,6 +71,6 @@ Es ging auch um das Soliton, bei dem der wellenartige und der teilchenartige Cha
 
 Ich knüpfe bei Kapitel 1  : [Herleitung\_Quantenmechanik](HerleitungQM.md) an, es galt, gelte und gilt:
 
-$$E=\frac{1}{\mathrm{i}}\int m \omega v^2 \mathrm{d}t,$$
+$$E=\frac{1}{\mathrm{i}}\int m \omega v^2 \mathrm{d}t = 0,$$
 
 $$\Rightarrow m\omega v^2= \text{const}.$$
