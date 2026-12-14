@@ -65,4 +65,4 @@ Fraktale Geometrie!
 
 Anschaulich bedeutet das:
 
-<img src="pisqrt2.jpg" style="margin: 40px auto; display: block;">
+<img src="pisqrt2.jpg" style="margin: 20px auto; display: block;">
