@@ -31,4 +31,4 @@ Ich habe eine eigene Farblehre entwickelt, die auf den Farbzusammenhängen des R
 
 Genom, Gehirn und Psyche sind Unterräume eines größeren Raums. Man könnte den Raum 'Mensch' nennen. Wahrscheinlich gibt es noch weitere Unterräume. Der Algorithmus kann über eine Spektralzerlegung/Hauptkomponentenanalyse diese Räume bestimmen.
 
-Zu Tanz und Bewegung und der Information; es gibt 'gute' und 'schlechte' Bewegungen. Das hat etwas damit zu tun, was als schön empfunden wird. Was ist Schönheit? Die guten Bewegungen sind zugleich die gesunden, das meint, dass der Tanz ohne Verletzungen von statten geht.
+Zu Tanz und Bewegung und der Information; es gibt 'gute' und 'schlechte' Bewegungen. Das hat etwas damit zu tun, was als schön empfunden wird. Was ist Schönheit? Die guten Bewegungen sind zugleich die gesunden, das meint, dass der Tanz ohne Verletzungen von statten geht. In der Schönheit liegt ein Heilungspotential.
