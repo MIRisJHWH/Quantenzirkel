@@ -81,7 +81,7 @@ Wenn man nun die Beziehungen für die De-Broglie-Welle und die Compton-Wellenlä
 
 $$f=m\frac{c^2}{\mathrm{h} \gamma \beta^2},$$
 
-hier tauchen jetzt plötzlich die Faktoren $\gamma $ bzw. $\beta $ aus der speziellen Relativitätstheorie auf. Genauso wie sie aus den Formeln herauspupsen.
+hier tauchen jetzt plötzlich die Faktoren $\gamma$ bzw. $\beta$ aus der speziellen Relativitätstheorie auf. Genauso wie sie aus den Formeln herauspupsen.
 
 Damit die Compton-Wellenlänge und die De-Broglie-Wellenlänge übereinstimmen, muss gelten:
 
