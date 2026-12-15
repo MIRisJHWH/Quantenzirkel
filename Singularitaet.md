@@ -74,3 +74,25 @@ Ich knüpfe bei Kapitel 1  : [Herleitung\_Quantenmechanik](HerleitungQM.md) an, 
 $$E=\frac{1}{\mathrm{i}}\int m \omega v^2 \mathrm{d}t = 0,$$
 
 $$\Rightarrow m\omega v^2= \text{const}.$$
+
+Es ist der Übergang Materie, Licht gemeint: Die Materie veriert ihre Ruhemasse; Ihre Winkelgeschwindigkeit divergiert gegen $\infty$. Für diesen Grenzprozess verschwindet die Energie. 
+
+Wenn man nun die Beziehungen für die De-Broglie-Welle und die Compton-Wellenlänge (korrekt) einsetzt erhält man eine charakteristische Frequennz:
+
+$$f=m\frac{c^2}{\mathrm{h} \gamma \beta^2},$$
+
+hier tauchen jetzt plötzlich die Faktoren $\gamma $ bzw. $\beta $ aus der speziellen Relativitätstheorie auf. Genauso wie sie aus den Formeln herauspupsen.
+
+Damit die Compton-Wellenlänge und die De-Broglie-Wellenlänge übereinstimmen, muss gelten:
+
+$$\beta^2=\frac{1}{2} \leftrightarrow \gamma= \sqrt{2},$$
+
+hier taucht der Faktor $\sqrt{2}$ wieder auf.
+
+Die Idee einer Physik, die jenseits unserer Dimensionen existiert, wo alle Größen konstant sind. Die Einheiten sind dann von den Größen entkoppelt. 
+
+Der Gedanke. Wenn die Lichtgeschwindigkeit konstant ist, müssten alle Größen kostant sein.
+
+ Zeit wäre demgeäß nur eine Illusion.
+ 
+ Ich glaube nicht, dass der Übergang von einem 'Punkt' zu zwei oder mehr Punkten geschah, sondern, dass nach dem Punkt sofort die Linie erschienen ist und somit der Raum. Als das Universum vom Punkt zur Linie / dem Raum überging, legte es eine undengliche Strecke zurück, was für Außenstehende unendlich lang andauerte. Für das Universum selbst, verging die Zeit blitzschnell (Zeitdilatation). Ob wir es mit einem Zustand unendlicher Dichte bzw. punktförmigen Volumens zu tun haben, hängt seinerseits vom Bezugssystem ab, das wir wählen.
