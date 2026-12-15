@@ -8,3 +8,9 @@ In diesem Teil soll es um die eigentlich bahnbrechende Idee gehen, klassische Da
 Ein Setting könnte wie folgt aussehen:
 
 <img src="blumedlebens.jpg" alt="Anwendung der Blume des Lebens auf den Quantencomputer" style="display: block; margin: 80px auto; max-width: min(100%, 480px); height: auto; transform: rotate(270deg);">
+	
+Jede Klanquelle hat seine eigene Basis (Eigenbasis)!
+	
+Es muss einen Weg geben, die Instrumente gemäß ihrem Eigenspektrum zusammemzuführen.
+
+
