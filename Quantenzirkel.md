@@ -13,4 +13,5 @@ Jede Klanquelle hat seine eigene Basis (Eigenbasis)!
 	
 Es muss einen Weg geben, die Instrumente gemäß ihrem Eigenspektrum zusammemzuführen.
 
+Es zeigte sich auch als sinngemäß in Tönen zu denken und Akkorde erstmal außen vor zu lassen; ein Vektor / eine Superposition, der/die alle Kombinationen aus Klangquelle und Tonfolge enthält! Durch geschicktes Messen bzw. durch einne entsprechenden Quantenschaltkreis 'überleben' gerade die Kombinationen/Superpositionen, die dem Wesen der Musik / des Schaltkreises entsprechen. Möglich wäre es auch einen Automaten zu entwickeln, der Liedern einen Quantenschaltkreis zuordnet, sodass der Vektor / die Superposition aller möglichen Lieder sprich alle Töne und alle Instrumente (Quatenparallelismus) als Ausgangspunkt genommen werden kann. Mit Ausgangspunkt ist der Ausgangs- / bzw- der Inputvektor gemeint und der Schaltkreis wirkt darauf vergleichbar mit einem Projektor, der die physikalisch möglichen Zustände (Quantenschaltkreis = Lied) aus der Überlagerung 'herausfischt'.
 
