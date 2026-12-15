@@ -25,6 +25,7 @@ active learning siamesisches neuronales Netzwerk
 $$\braket{x \vert y} = [0,1]$$
 
 Gram-Matrix : 
+
 $$G = 
 \begin{pmatrix}
 	\braket{x\vert x} & \braket{x\vert y} & . & . & . \\
