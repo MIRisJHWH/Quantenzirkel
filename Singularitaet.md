@@ -88,11 +88,13 @@ Damit die Compton-Wellenlänge und die De-Broglie-Wellenlänge übereinstimmen, 
 $$\beta^2=\frac{1}{2} \leftrightarrow \gamma= \sqrt{2},$$
 
 hier taucht der Faktor $\sqrt{2}$ wieder auf.
-
+	
 Die Idee einer Physik, die jenseits unserer Dimensionen existiert, wo alle Größen konstant sind. Die Einheiten sind dann von den Größen entkoppelt. 
-
+	
 Der Gedanke. Wenn die Lichtgeschwindigkeit konstant ist, müssten alle Größen kostant sein.
 
- Zeit wäre demgeäß nur eine Illusion.
- 
- Ich glaube nicht, dass der Übergang von einem 'Punkt' zu zwei oder mehr Punkten geschah, sondern, dass nach dem Punkt sofort die Linie erschienen ist und somit der Raum. Als das Universum vom Punkt zur Linie / dem Raum überging, legte es eine undengliche Strecke zurück, was für Außenstehende unendlich lang andauerte. Für das Universum selbst, verging die Zeit blitzschnell (Zeitdilatation). Ob wir es mit einem Zustand unendlicher Dichte bzw. punktförmigen Volumens zu tun haben, hängt seinerseits vom Bezugssystem ab, das wir wählen.
+Zeit wäre demgeäß nur eine Illusion.
+	 
+Ich glaube nicht, dass der Übergang von einem 'Punkt' zu zwei oder mehr Punkten geschah, sondern, dass nach dem Punkt sofort die Linie erschienen ist und somit der Raum. Als das Universum vom Punkt zur Linie / dem Raum überging, legte es eine undengliche Strecke zurück, was für Außenstehende unendlich lang andauerte. Für das Universum selbst, verging die Zeit blitzschnell (Zeitdilatation). Ob wir es mit einem Zustand unendlicher Dichte bzw. punktförmigen Volumens zu tun haben, hängt seinerseits vom Bezugssystem ab, das wir wählen. Entweder wir betrachten das Universum von außerhalb, das bedeutet unendliche Dichte, punktförmiges Volumen oder von innerhalb, unendliche Distanzen:
+	 
+ $$\Delta s = \gamma \Delta s_0.$$
