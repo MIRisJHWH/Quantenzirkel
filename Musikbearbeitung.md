@@ -116,6 +116,9 @@ $$Y=\braket{\psi \vert \text{sample 1}}\braket{\text{sample 1}\vert \psi},$$
 
 wie viel Anteil hat der Überlapp am Lied. Dieser Wert $Y$ kann entlang der Zeitachse $\ket{k}$ maximiert werden, wodurch erzielt wird, dass im Falle, dass er 1 wird (inklusivierend eines Normierungsfaktors) das sample 1 tatsächlich im Lied $\psi$ zu finden ist.
 
+
+<p style="font-size: 1.25em; font-weight: bold;">Hier weitere Berechnungen anfügen</p>
+
 Für die allgemeine Betrachtung (architektonisch) gelte meine Hypothese:
 Das Modell soll gegen 3 Werte streben:
 
