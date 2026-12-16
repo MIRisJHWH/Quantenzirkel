@@ -37,7 +37,7 @@ Dabei fällt mir auf, dass es in der Quantenmusik zu diskreten Mustern kommt; Mu
 Nochmal zur Wiederholung: ein Lied habe den Messwert Härte 10 und den Messwert Kraft auch 10. In der Quantenmechanik verhält es sich jetzt aber so, dass das Lied mit Härte 10 und Kraft 10 einem Zustand entspricht. Man misst das System in einer vereinigten Basis Härte, Kraft und sieht, dass für Härte und Kraft derselbe Eigenwert herauskommt. Das bedeute, das System ist in jener hinsicht ununterscheidbar. Man kann nicht unterscheiden, ob das System also das Lied hart oder kraftvoll ist, sonder weiß lediglich, es sei hart und kraftvoll. Wenn jetzt die dritte Messgröße hinzukommt, dann wüssten wir, 10 hart, 10 kraftvoll, 10 hell. Wenn man aber 0 hell mäße, dann wäre auch die Härte größer und die Kraft wäre kaum beeinflusst. Je nachdem welche Strukturen unser Problem also hat, werden unterschiedliche Verfahren angewandt. Verfahren, die aus der Quantenmechanik bekannt sind. Eine Entartung wird durch hinzugeben einer weiteren Messgröße aufgehoben. Das Spektrum, das vorher nur die Eigenschaften Härte und Kraft kannte, wird um eine Dimension Helligkeit erweitert, sodass Zustände, die vorher aufgrund der Struktur der Quantenmechanik ununterscheidbar waren, unterscheidbar werden. Denn in der Quantenmechanik ist der Zustand eines Systems unvermeidbar an seine Messgröße und deren Messwert, also dessen Eigenwerte gekoppelt. 
 
 
-<p style="font-size: 1.25em; font-weight: bold;">Hinweis: Wie entstehen Quantenzahlen beim Wasserstoffatom?</p>
+<p style="font-size: 1.25em; font-weight: bold;">Hinweis zum Weiterdenken: Wie entstehen Quantenzahlen beim Wasserstoffatom?</p>
 
 
 
