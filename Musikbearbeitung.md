@@ -18,7 +18,7 @@ Jetzt geht es weiter; die Lösung des Algorithmus bzw. der Maschine wird durch e
 
 $$M \begin{pmatrix} \ket{\text{Gitarre}} \\ \ket{\text{Gesang}} \\ \ket{\text{Trompete}} \\ . \\ . \\ . \end{pmatrix} = \begin{pmatrix} \ket{\psi_1} \\ \ket{\psi_2} \\ \ket{\psi_3} \\ . \\ . \\ . \end{pmatrix},$$
 
-wobei die Slicedicke respektive die Größe des maximalen Parameters $i_{max}$ bestimmt wie das Programm die Matrixelemente von $M$ bestimmt. Es muss sich also um einen Quantenparallelismus handeln: Zuerst berechnet der Quantencomputer alle Möglichkeiten der Instrumentalbelegung maximaler Slicedicke also $i_{max}=1$ - ein Slice. Der Quantencomputer erhält daraufhin maximal viele Lösungen des Gleichungssystems, welches dann wie folgt ausieht:
+wobei die Slicedicke respektive die Größe des maximalen Parameters $i_{max}$, für $i$ siehe oben, bestimmt wie das Programm die Matrixelemente von $M$ bestimmt. Es muss sich also um einen Quantenparallelismus handeln: Zuerst berechnet der Quantencomputer alle Möglichkeiten der Instrumentalbelegung maximaler Slicedicke also $i_{max}=1$ - ein Slice. Der Quantencomputer erhält daraufhin maximal viele Lösungen des Gleichungssystems, welches dann wie folgt ausieht:
 
 $$m_{11} \ket{\text{Gitarre}} + m_{12} \ket{\text{Gesang}} + m_{13} \ket{\text{Trompete}} + ... = \ket{\psi_1}$$
 
