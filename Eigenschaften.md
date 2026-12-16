@@ -18,7 +18,7 @@ Gesucht ein v.S.k.O. Musik und Sprache!
 
 In Worten ausgedrückt meint das, das, was Musik eindeutig beschreiben könnte, also sodass es eine eigene Basis sprich Eigenbasis gäbe und gibt, was wahrscheinlich nicht mit unserem Sprachgebrauch zu fassen wäre.
 
-Genausp kann man überlegen und sagen, dass wir nun Messgrößen suchen, die unsere Sprache eindeutig charakterisieren, also eine Eigenbasis für unsere Sprache.
+Genauso kann man überlegen und sagen, dass wir nun Messgrößen suchen, die unsere Sprache eindeutig charakterisieren, also eine Eigenbasis für unsere Sprache.
 
 Die Idee war es nun einen gemeinsamen abstrakten Hilbertraum zu finden, der aus Daten der Sprache als auch Daten der Musik aufgespannt wird.
 
