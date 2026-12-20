@@ -29,3 +29,5 @@ $\rightarrow j[k]=1$
 else $j[k]=0.$
 
 Wenn das sample/der Rohling in den Song passt (if-Abfrage positiv), wird ein binäres Ja in der Variable $j[k]$ zurückgegeben, falls der Rohling nicht komplett in den Song passt (if-Abfrage negativ), wird ein binäres Nein zurückgegeben.
+
+Die Stelle an der der Rohling in den Song passte, wird sich gemerkt und im weiteren verwendet.
