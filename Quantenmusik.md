@@ -31,3 +31,5 @@ else $j[k]=0.$
 Wenn das sample/der Rohling in den Song passt (if-Abfrage positiv), wird ein binäres Ja in der Variable $j[k]$ zurückgegeben, falls der Rohling nicht komplett in den Song passt (if-Abfrage negativ), wird ein binäres Nein zurückgegeben.
 
 Die Stelle an der der Rohling in den Song passte, wird sich gemerkt und im weiteren verwendet.
+
+Ich denke, dass es im allgemeinen nicht darum ginge, dass jedes Lied gegen jedes Lied abgespult werde. Es verhält sich ein wenig wie mit 'classical shadows'. Es geht viel mehr darum, jene Lieder gegeneinander abzuspulen, die eine tiefere Klangstruktur beherbegern. Um es etwas abstrakt auszudrücken.
