@@ -19,7 +19,9 @@ oben dargestellt ist eine Wahrscheinlichkeitsamplitude wie wir sie ähnlich find
 
 Ein abstraktes Beispiel soll veranschaulichen wie es gemeint ist; es handelt sich um eine mit Inkscape erstellete Grafik.
 
-[Datentensor](Datentensor.svg)
+<img src="Datentensor.svg" alt="Datentensor" style="width: 500px; height: auto; margin: 50px auto; display: block;">
+
+Für die Lernstruktur kann ein hexagonales Netzwerk angenommen werden. Die Knoten sind gemäß eines hexagonalen Gitters angeordnet (Blume des Lebens). Die Verbindungsstellen sind die Funktionen, die allesamt miteinander verschachtelt sind. Zusätzlich kommt es zur Berechnung von Gradienten und mithilfe des gradient descent Verfahrens kann das organische Netzwerk lernen, Verbidnungen zu stärken bzw. zu schwächen. Der mehrdimensionale Quantenparallelismus bietet hiebei die Möglichkeit Knoten bzw. Neuronen mehrere Werte zuzuschreiben, da der Gradient von Weg A nach B nach D der gleiche sein muss wie von A nach C nach D, das aber für ein allgemeines neuronales Netzwerk nicht gegeben ist.
 
 
 
